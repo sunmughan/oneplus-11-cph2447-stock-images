@@ -46,3 +46,11 @@ and SHA-256 hash. Verify a downloaded file with
 Extracted and verified (per-operation SHA-256 plus final partition
 SHA-256 against the OTA manifest) from the official
 CPH2447_16.0.5.1301 `payload.bin`.
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
